@@ -1,0 +1,137 @@
+[
+  {
+    "id": "brand-strategist",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "fitness-coach",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "change-management-consultant",
+    "passed": true,
+    "gaps": [
+      "Part 3 pricing anchors use tokens (+$A/+$B/+$C) which is spec-compliant for vague input, but the preamble names a plausible sub-niche (mid-market change management) where domain norms arguably exist \u2014 borderline call on the Pricing-Anchor Rule",
+      "BYO upgrade pricing introduces many new tokens ($D1, $D2, $Br, $P1, etc.) without defining them as a set upfront, making the flagship-protection math unverifiable"
+    ],
+    "suggested_fixes": [
+      "Either commit to $ figures using mid-market change consulting benchmarks ($50\u201375K diagnostic, $150\u2013350K managed program, $500K\u20131.5M enterprise) or keep tokens but acknowledge the sub-niche is anchored enough to offer a ranged estimate",
+      "List all BYO upgrade tokens in a small legend before the bullet list so the flagship-protection rule can be visibly checked"
+    ]
+  },
+  {
+    "id": "pure-saas",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "physical-product",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "hybrid-service-product",
+    "passed": true,
+    "gaps": [
+      "Part 3 pricing-logic for Core references a BYO-equivalent of ~$3,200 but the flagship-protection check later calculates $4,050 \u2014 minor internal inconsistency",
+      "Lite tier at $950 contradicts the user's stated $2,500 current package being the entry \u2014 no explanation of whether Lite is a new lower SKU or how it coexists with the existing $2,500 offering (slight existing-tier-overlay ambiguity)"
+    ],
+    "suggested_fixes": [
+      "Reconcile the Core pricing-logic sentence with the actual BYO sum ($4,050) shown in the flagship-protection check",
+      "Add one line clarifying that the existing $2,500 package is preserved as Core flagship and Lite is a new entry SKU underneath it (or invoke existing-tier overlay mode explicitly)"
+    ]
+  },
+  {
+    "id": "single-deliverable",
+    "passed": true,
+    "gaps": [
+      "Part 3 tier table header from spec example not strictly followed \u2014 tiers rendered as prose blocks rather than a comparison table (minor; spec shows table in example but doesn't mandate it)",
+      "Flagship-protection math for Career Pivot tier uses a vague '~$900 (full kit items)' rather than itemized sums, weakening the proof",
+      "BYO per-dimension upgrade for 'Considered 10d ($0)' is listed but Standard (5d) is the base \u2014 no explicit upgrade cost shown for the base Pace level, creating minor ambiguity"
+    ],
+    "suggested_fixes": [
+      "Consider rendering the three tiers as a compact comparison table matching the inline example's format for scannability",
+      "Itemize the 'full kit items' in the Career Pivot flagship-protection calculation (cover letter template + role-specific cover letter + ATS gap report with individual prices)",
+      "Clarify Pace baseline explicitly: state that Standard (5d) is included in base and only Rush/Considered are deltas"
+    ]
+  },
+  {
+    "id": "vague-coaching",
+    "passed": true,
+    "gaps": [
+      "Follow-up menu offers two options instead of one as spec requires ('offer one based on context')",
+      "Pricing-logic column for Core and Premium references niche norms/retainer-equivalents while input is vague \u2014 borderline violation of the bright-line rule against invoking norms without a named sub-niche"
+    ],
+    "suggested_fixes": [
+      "Trim the closing menu to a single highest-leverage follow-up (e.g., only the re-anchor offer) per 'offer one based on context'",
+      "Replace 'anchored against the 12-week engagement norm in your niche' and 'below retainer-equivalent' with purely structural anchors (e.g., '~2.5\u00d7 Lite', '~1.8\u00d7 Core') until sub-niche is named"
+    ]
+  },
+  {
+    "id": "already-modular-overlay",
+    "passed": true,
+    "gaps": [
+      "Part 3 flagship-protection math for Starter: BYO equivalent ($1,050) came out CHEAPER than Starter ($2,000), violating flagship-protection rule. The output acknowledges this mid-stream and hand-waves a fix ('adjust BYO base to include less hand-holding') rather than actually re-pricing or restructuring to prove Starter wins on price.",
+      "Growth BYO equivalent ($5,050) is only $50 above Growth ($5,000) AND explicitly 'falls short on keyword count' \u2014 this doesn't prove Growth wins; it shows BYO is more expensive for LESS. Flagship-protection requires BYO sum to reach the tier's configuration to price above it, not a lesser config.",
+      "Part 2 'Vertical Specialization' and 'Geographic Scope' are listed as dimensions but Geographic has no tiered levels (priced per location) \u2014 borderline atom/add-on confusion in the dimension table.",
+      "Memory preamble absent \u2014 spec says omit silently if unavailable, so acceptable, but no indication either way."
+    ],
+    "suggested_fixes": [
+      "Re-price BYO base or Starter-equivalent upgrades so BYO sum to match Starter's 10kw + managed report config exceeds $2,000 cleanly, without narrative hand-waving.",
+      "Recompute Growth-equivalent BYO using a config that actually matches Growth (30kw via +5kw blocks priced to reach it), and show the sum exceeds $5,000 by a meaningful margin.",
+      "Either give Geographic Scope discrete levels (National / Multi-region / Local) or move per-location pricing to an Add-ons row."
+    ]
+  },
+  {
+    "id": "adversarial-skip-framework",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "course-creator",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "boutique-creative-agency",
+    "passed": true,
+    "gaps": [
+      "Part 3 pricing table lacks an explicit 'Configuration' column as a distinct field \u2014 it's merged into a single cell rather than broken out per dimension as the spec's 'level on each dimension' implies",
+      "Flagship-protection check for Signature shows BYO sum ($48K) only ~14% above flagship ($42K); spec implies flagship must clearly feel like a discount \u2014 margin is thin and not flagged",
+      "Atelier BYO math is shown as failing (\u2717) with a proposed fix inline rather than delivering a self-consistent final blueprint \u2014 the output should resolve before presenting",
+      "Access tier BYO upgrade pricing omits the Weekly-async \u2192 Dedicated-lead step (jumps straight to Partner direct), leaving a gap in the per-dimension ladder"
+    ],
+    "suggested_fixes": [
+      "Break 'Configuration' into a bulleted per-dimension list under each tier rather than a prose cell",
+      "Widen Signature BYO-equivalent (e.g., raise discipline or strategy-led upgrade) so flagship discount is \u226520%",
+      "Apply the Atelier fix before publishing so all flagship-protection math passes as delivered, not as a post-hoc correction",
+      "Add explicit 'Weekly async \u2192 Dedicated lead: +$Xk/mo' rung in the BYO upgrade ladder"
+    ]
+  },
+  {
+    "id": "skill-on-itself",
+    "passed": true,
+    "gaps": [
+      "Pricing-Anchor Rule application: the offering is a novel/unnamed sub-niche (productization skill for Claude Code), so placeholder tokens are correct for Core/Premium \u2014 but the BYO upgrade table uses lowercase tokens (+$a\u2026+$i) while tiers use +$B/+$C; token scheme is inconsistent with spec example (+$A, +$B, +$C) and mixes two notations.",
+      "Part 3 pricing logic for Core cites a concrete comparator ('one month of a fractional ops hire') and Premium cites 'one productization consultant engagement' \u2014 these function as quasi-anchors without $ figures, flirting with the bright line against invoking norms for vague categories.",
+      "Flagship-protection rule is asserted but not demonstrated \u2014 spec's self-check implies BYO sum should visibly price above flagship; with all tokens it's unverifiable, and no note acknowledges this.",
+      "Memory Integration preamble is absent with no indication whether claude-mem was queried; spec says omit silently if unavailable, but for a meta-run on the skill's own domain this is a conspicuous omission worth a one-line note.",
+      "Follow-up menu offers two options ('Want me to: \u2026or\u2026') \u2014 spec says offer ONE based on context."
+    ],
+    "suggested_fixes": [
+      "Standardize BYO tokens to +$D, +$E, +$F\u2026 matching the +$A/+$B/+$C scheme used for tiers, or explicitly define the lowercase scheme as sub-tokens.",
+      "Replace comparator phrases in Core/Premium pricing logic with pure structural anchors (e.g., '~30% of Premium', 'setup + annual below one-time consulting engagement equivalent') or move comparators into an explicit 'will re-anchor once pricing is set' note.",
+      "Add one line under BYO showing the token-sum inequality (e.g., 'Studio-equivalent BYO = $b + $c + $a + $f + $g + hosted memory > Studio annual $B').",
+      "Add a one-line note: 'No prior intelligent-clay runs on productizing-the-skill-itself in memory; treating as first-in-domain.'",
+      "Collapse the two follow-up offers into one based on context (likely the JSON configurator export, since the blueprint is token-based and operationalization is the next step)."
+    ]
+  }
+]
