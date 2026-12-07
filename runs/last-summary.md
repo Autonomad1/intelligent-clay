@@ -1,6 +1,6 @@
-# Self-iteration run — 2026-11-30-092459
+# Self-iteration run — 2026-12-07-092404
 
-**Pass rate:** 13/13
+**Pass rate:** 10/13
 
 **Detail:** [`gap-analysis.json`](gap-analysis.json)
 
