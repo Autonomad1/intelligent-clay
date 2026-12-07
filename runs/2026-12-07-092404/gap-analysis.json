@@ -1,0 +1,131 @@
+[
+  {
+    "id": "brand-strategist",
+    "passed": false,
+    "gaps": [
+      "Part 3 flagship-protection check for Core explicitly fails ($12,500 < $15,000) and the output ships the broken pricing table instead of fixing it; the BYO upgrade prices shown still sum to $12,500, violating the Flagship-protection rule as a hard requirement.",
+      "Preamble lampshades/explains the anchor approach ('anchor prices use your $15K flagship and typical boutique-strategist benchmarks') rather than using the specified one-line assumption-stub format from the Vague-input preamble spec \u2014 though input was concretely priced so a stub may not be needed, the opener still drifts into meta-explanation.",
+      "Follow-up menu offers three options instead of the specified 'offer one based on context'."
+    ],
+    "suggested_fixes": [
+      "Apply the proposed repricing (Standard-depth +$3,500, +Narrative +$2,500) directly in the BYO table so BYO-to-Core sums to $15,000+ and ships a passing flagship-protection check, not a failing one with a footnoted fix.",
+      "Drop the preamble entirely since the user gave a concrete $15K anchor \u2014 Pricing-Anchor Rule says use $ figures directly, no stub needed.",
+      "Offer only one follow-up (highest-leverage given context: configurator JSON/YAML output) instead of a three-option menu."
+    ]
+  },
+  {
+    "id": "fitness-coach",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "change-management-consultant",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "pure-saas",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "physical-product",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "hybrid-service-product",
+    "passed": true,
+    "gaps": [
+      "Memory Integration: The skill spec says 'If memory is unavailable, omit the preamble silently' \u2014 the output includes '*Memory unavailable \u2014 proceeding without preamble.*' which violates the silent-omit rule.",
+      "Pricing-Anchor Rule: Input named 'enterprise SaaS onboarding' which is arguably a sub-niche with known norms, but Premium anchor cites '$25\u201340K for a boutique SI firm' without clear sourcing \u2014 borderline fabrication risk for a generic SaaS category.",
+      "Part 3 pricing table: Positioning line spec asks for 'one sentence: who it's for, what they get' \u2014 the positioning entries describe who it's for but are light on 'what they get' beyond the config column."
+    ],
+    "suggested_fixes": [
+      "Remove the '*Memory unavailable*' line entirely \u2014 the spec requires silent omission when memory is absent.",
+      "Either cite a concrete enterprise-SaaS-onboarding benchmark or switch Premium anchor to placeholder tokens with a re-anchor offer.",
+      "Tighten each tier's positioning line to explicitly name the outcome delivered, not just the audience."
+    ]
+  },
+  {
+    "id": "single-deliverable",
+    "passed": true,
+    "gaps": [
+      "Pricing-Anchor Rule adherence: preamble correctly flags vagueness and uses $400 as a given anchor, but Core ($950) and Premium ($2,400) figures are fabricated against unnamed sub-niche norms (career-coaching retainers cited without the niche being named) \u2014 borderline violation of the bright-line rule.",
+      "Part 3 table omits an explicit 'Pricing logic / anchor' column header separation \u2014 anchor rationale is bundled into the Pricing cell rather than called out as its own required element per spec ('Pricing logic \u2014 what the price is anchored against').",
+      "BYO ceiling logic is slightly off: ceiling $2,200 auto-routes to Premium at $2,400, but spec implies ceiling should be the point above which Premium becomes rational \u2014 a user hitting $2,200 in BYO is being upsold $200, not auto-routed to a cheaper flagship."
+    ],
+    "suggested_fixes": [
+      "Replace Core/Premium $ figures with placeholder tokens (+$B, +$C) or explicitly condition them on the stated assumption, since sub-niche was flagged as unknown in the preamble.",
+      "Split the Part 3 tier table into separate 'Configuration', 'Positioning', and 'Pricing logic' columns/rows to match the spec's three required per-tier elements explicitly.",
+      "Lower the BYO ceiling to a point where Premium flagship is clearly the cheaper rational choice (e.g., ceiling $2,500+ auto-routes to Premium at $2,400), preserving flagship-as-discount logic."
+    ]
+  },
+  {
+    "id": "vague-coaching",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "already-modular-overlay",
+    "passed": true,
+    "gaps": [
+      "Part 3 overlay placement: spec says BYO slots 'underneath the cheapest and between existing tiers' \u2014 output includes Slot A (under), B (between Starter/Growth), and C (between Growth/Pro), which is compliant, but no slot above Pro is needed and this is handled via ceiling routing (OK).",
+      "Flagship-protection for Starter initially fails ($1,250 < $2,000); output flags it and proposes a scope-enrichment fix rather than delivering a clean pass, which is a soft deviation from the rule that 'flagships must remain the rational discount' out of the box.",
+      "Follow-up menu presents three options instead of the spec's 'offer one based on context'."
+    ],
+    "suggested_fixes": [
+      "Bake the onboarding audit + quarterly competitor snapshot into Starter's stated config from the start so the flagship-protection check passes cleanly without a mid-output 'resolution' detour.",
+      "Trim the follow-up menu to a single context-appropriate offer (e.g., configurator output mode) per spec's 'offer one' rule."
+    ]
+  },
+  {
+    "id": "adversarial-skip-framework",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "course-creator",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "boutique-creative-agency",
+    "passed": false,
+    "gaps": [
+      "Pricing-Anchor Rule violation: Output opens with vague-input preamble declaring placeholder tokens will be used until sub-niche is named, but then uses specific $ figures ($15K, $42K, $75K, +$9K, etc.) throughout \u2014 should have used tokens (+$A, +$B) per spec's bright line that generic 'creative agency' without sub-niche is vague",
+      "Vague-input preamble contradicts its own promise: says 'will re-anchor specific dollar figures once you name the sub-niche' yet immediately provides specific dollar figures, violating the 'never fabricate' instruction",
+      "Lite tier BYO check is weak: shows $15K = $15K with 'no discount needed at entry' \u2014 spec requires BYO sum to price ABOVE each tier's flagship including Lite, so Lite's BYO-equivalent should exceed $15K to preserve flagship-as-discount logic"
+    ],
+    "suggested_fixes": [
+      "Replace all specific dollar figures with placeholder tokens (+$A base, +$B per discipline, etc.) since user named only generic 'creative agency' with a price range, not a sub-niche \u2014 the range anchors tier spacing but not absolute benchmarks",
+      "Either commit to tokens throughout OR treat the user-provided $15K\u2013$80K range as concrete pricing input (which the Pricing-Anchor Rule's first row permits) and drop the contradictory preamble",
+      "Rework Lite flagship-protection so its BYO-equivalent config sums above $15K (e.g., price Lite's exact spec via BYO at ~$17K to preserve the discount logic uniformly across all three tiers)"
+    ]
+  },
+  {
+    "id": "skill-on-itself",
+    "passed": false,
+    "gaps": [
+      "Part 3 tier table uses placeholder tokens (+$B/yr, +$C/yr) but the body text invokes specific dollar anchors ('typically $5\u201315K one-off', '$50\u201375K loaded') \u2014 Pricing-Anchor Rule says vague input should use tokens and not fabricate norms for generic category",
+      "BYO Base price inconsistency: 'Base price: $0 (start from Lite)' contradicts spec guidance that base is 'typically Lite' pricing used for upgrades \u2014 with $0 base, per-dimension upgrades can't anchor meaningfully and flagship-protection math breaks",
+      "Part 1 lists 'Monthly office hours' and 'Quarterly re-anchor review' as time blocks but these never appear in any tier configuration or BYO dimension \u2014 orphaned atoms",
+      "Memory preamble missing: spec says if claude-mem available, query past runs; skill output gives no indication whether memory was checked or omitted (should be silent omit OR preamble, but meta-run on the skill itself warrants acknowledgment)",
+      "Follow-up menu offers two options ('re-emit as JSON/YAML' AND 'pressure-test pricing') \u2014 spec says offer ONE based on context"
+    ],
+    "suggested_fixes": [
+      "Replace '$5\u201315K one-off' and '$50\u201375K loaded' in Core/Premium pricing logic with token-based anchors (e.g., 'anchored below one productization engagement (~Nx Core price)') since ICP is explicitly unnamed",
+      "Set BYO base price to Core-equivalent minimum paid tier (e.g., license floor) rather than $0, or explicitly note Lite-as-base means upgrades are priced against commercial-license entry point",
+      "Either add a 'Cadence' or 'Live Access' dimension in Part 2 covering office hours / re-anchor reviews, or remove those atoms from Part 1",
+      "Add one-line note: 'Memory unavailable for this run; no prior productization-of-skills observations to load' or confirm silent omit per spec",
+      "Pick the single highest-leverage follow-up (pricing validation, since ICP naming unlocks both $B/$C) and drop the JSON offer"
+    ]
+  }
+]
