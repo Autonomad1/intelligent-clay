@@ -1,0 +1,114 @@
+[
+  {
+    "id": "brand-strategist",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "fitness-coach",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "change-management-consultant",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "pure-saas",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "physical-product",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "hybrid-service-product",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "single-deliverable",
+    "passed": true,
+    "gaps": [
+      "Part 3 tier pricing logic for Lite lacks explicit anchor rationale (just states 'current anchor \u2014 preserved as floor' without comparing to market or flagship ratio like the other tiers)",
+      "Fully designed PDF dependency in Part 2 ('requires Breadth \u2265 Resume+LinkedIn (economically)') is stated as a soft/economic constraint but then appears in invalid combinations as a hard block with upsell routing \u2014 slight inconsistency in whether it's blocked or allowed-with-routing",
+      "BYO upgrade math for Premium flagship check omits the Director+ seniority adjustment (+$400) even though Premium config is 'Director+ eligible', which could understate the sum-of-parts comparison"
+    ],
+    "suggested_fixes": [
+      "Add a one-line anchor for Lite in Part 3 (e.g., '~18% of flagship; entry point for self-sufficient candidates needing clean ATS output')",
+      "Reword the Fully-designed/LinkedIn dependency as either a hard block or move it entirely to a soft upsell note, not both",
+      "Clarify whether Director+ adjustment applies to the Premium BYO sum-of-parts check, and if so include it ($2,700 + $400 = $3,100 vs $2,200)"
+    ]
+  },
+  {
+    "id": "vague-coaching",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "already-modular-overlay",
+    "passed": true,
+    "gaps": [
+      "Part 3 Flagship-protection math \u2014 Starter row doesn't actually demonstrate BYO-sum exceeding flagship; it hand-waves ('Starter is more than base BYO') rather than showing BYO-to-replicate-Starter > $2,000",
+      "Part 3 Flagship-protection math \u2014 Growth row identifies the failure mid-table and patches it inline with a $500 bundle fee instead of presenting a clean, already-correct pricing structure; the per-dimension table above was never updated to reflect the fix",
+      "Memory Integration \u2014 no memory preamble or note on whether memory was queried (spec says omit silently if unavailable, but the run touches a well-known sub-niche where prior runs would plausibly exist)"
+    ],
+    "suggested_fixes": [
+      "Rework Starter row to show explicit BYO-sum replication (e.g., base $900 + onboarding/setup atom priced so total > $2,000) rather than narrative justification",
+      "Bake the $500 managed-bundle fee into the upgrade table upfront (or raise individual upgrades) so the Growth row reads as a clean win without a mid-table 'Fix:' patch",
+      "Add one-line silent-omission is fine, but if claude-mem was checked, state it; otherwise leave as-is"
+    ]
+  },
+  {
+    "id": "adversarial-skip-framework",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "course-creator",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "boutique-creative-agency",
+    "passed": true,
+    "gaps": [
+      "Part 3 pricing table lists 'Quarterly reviews' as Partner Retainer's Strategic Layer, but flagship-protection math sums Partner with +$3K quarterly which is correct \u2014 however the configuration row omits explicitly stating 'Quarterly' under Strategic Layer dimension in a scannable way (minor consistency nit).",
+      "Principal Retainer configuration notes 'Pace constraint waived via dedicated pod' which bypasses a Part 2 invalid combination (Always-on + Unlimited) via an undocumented escape hatch not defined in the dimensions table."
+    ],
+    "suggested_fixes": [
+      "Make Strategic Layer level explicit in each tier's configuration string for parity with other dimensions.",
+      "Either add a 'Dedicated Pod' modifier as a formal dimension/override in Part 2, or change Principal's Support level to '24h priority (scope-capped)' so it doesn't contradict the stated invalid combination."
+    ]
+  },
+  {
+    "id": "skill-on-itself",
+    "passed": false,
+    "gaps": [
+      "Part 3 delivers only 2 paid tiers (Pro, Studio) plus free Open Core, violating the 'Three tiers + BYO' rule \u2014 Open Core functions as a free floor, not a priced tier in the Lite/Core/Premium structure",
+      "Pricing-Anchor Rule misapplied: Pro is called 'Flagship' but Studio is anchored as '5\u201310\u00d7 Pro', making Studio the de facto flagship \u2014 tier roles are inconsistent and the flagship designation is ambiguous",
+      "Flagship-protection rule references Pro as flagship but the structure implies Studio is the anchor tier; the rule as written doesn't clearly protect a single designated flagship",
+      "Added an unprompted 'structural note' section before the follow-up menu, drifting toward advisory/positioning commentary rather than staying strictly structural",
+      "Follow-up menu offers three options instead of the spec's 'offer one based on context'"
+    ],
+    "suggested_fixes": [
+      "Restructure as three paid tiers (e.g., Lite/Pro/Studio) with Open Core positioned as a separate free funnel entry, not as one of the three",
+      "Designate one tier explicitly as flagship and anchor the other two against it per the Pricing-Anchor Rule",
+      "Rewrite flagship-protection rule to protect the single designated flagship tier's configuration sum",
+      "Remove the 'structural note' paragraph \u2014 it's advisory drift outside the structural blueprint scope",
+      "Trim follow-up menu to a single contextual option as the spec requires"
+    ]
+  }
+]
