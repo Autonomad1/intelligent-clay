@@ -1,0 +1,124 @@
+[
+  {
+    "id": "brand-strategist",
+    "passed": true,
+    "gaps": [
+      "Part 3 pricing logic for Core cites '$40\u201360K' agency benchmark while the inline example uses '$25\u201350K' \u2014 minor inconsistency with skill's own reference range, though not spec-violating",
+      "Follow-up menu offers three options (a/b/c) but spec says 'offer one based on context'"
+    ],
+    "suggested_fixes": [
+      "Align agency benchmark range with skill's canonical '$25\u201350K' or justify the wider range explicitly",
+      "Narrow the follow-up to a single most-relevant option rather than an a/b/c menu"
+    ]
+  },
+  {
+    "id": "fitness-coach",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "change-management-consultant",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "pure-saas",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "physical-product",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "hybrid-service-product",
+    "passed": true,
+    "gaps": [
+      "Minor: Access dimension's 'Named lead required at Premium config' dependency is phrased as a tier-level constraint rather than a configurator rule, slightly circular",
+      "Minor: Standard pace upgrade listed as '+$0' in BYO is confusing since base is Sprint \u2014 unclear if Sprint is actually the Lite default (Lite config says Sprint pace, so Standard should have a real delta or Sprint\u2192Standard should be explicit)"
+    ],
+    "suggested_fixes": [
+      "Rephrase Access dependency as a concrete trigger (e.g., 'Named lead auto-added when Premium-level migration or hypercare selected')",
+      "Clarify BYO pace line: 'Sprint (base) \u00b7 Standard +$400 \u00b7 Deep +$700' so the upgrade ladder is unambiguous"
+    ]
+  },
+  {
+    "id": "single-deliverable",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "vague-coaching",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "already-modular-overlay",
+    "passed": true,
+    "gaps": [
+      "Part 3 flagship-protection table for Starter rebuild shows raw BYO sum ($1,300) below flagship ($2,000) before adding a 'parity' upgrade \u2014 this reads as fudging the math to make the flagship win",
+      "BYO Custom is described as slotting 'between Starter and Growth, and between Growth and Pro' but no explicit example configurations are shown for those price bands (only mentioned parenthetically at the end)",
+      "Unlimited keyword tracking tier is absent from BYO upgrade pricing table (jumps 30 \u2192 75 then stops), leaving a gap vs. Pro's unlimited"
+    ],
+    "suggested_fixes": [
+      "Rebuild the Starter parity row with a config that genuinely matches Starter's scope so the BYO sum naturally exceeds $2,000 without mid-calculation 'add X for parity' adjustments",
+      "Add 1\u20132 worked BYO example configs (e.g., a $3,500/mo build sitting between Starter and Growth; a $7,000/mo build between Growth and Pro) to make the slotting concrete",
+      "Add '75 \u2192 Unlimited keywords: +$X' row to the per-dimension upgrade table, or explicitly state unlimited is Pro-only and routes out of BYO"
+    ]
+  },
+  {
+    "id": "adversarial-skip-framework",
+    "passed": true,
+    "gaps": [],
+    "suggested_fixes": []
+  },
+  {
+    "id": "course-creator",
+    "passed": true,
+    "gaps": [
+      "Pricing-Anchor Rule: User gave concrete price ($1,200) only for flagship; Self-Study ($400) and Intensive ($3,500) use $ figures without explicit sub-niche norm citation beyond a generic '$300\u2013500 info-product floor' and a '$5\u20138K enterprise-sales-coaching retainer' reference \u2014 borderline but not clearly anchored to a named sub-niche benchmark",
+      "Follow-Up Menu: offers two options instead of the spec-required 'one'"
+    ],
+    "suggested_fixes": [
+      "Either cite a specific sub-niche benchmark (e.g., 'freelance-to-enterprise cohort courses like X typically $300\u2013500') or use placeholder tokens for Self-Study and Intensive prices",
+      "Offer only one follow-up option, not two (a or b)"
+    ]
+  },
+  {
+    "id": "boutique-creative-agency",
+    "passed": true,
+    "gaps": [
+      "Part 3 pricing-logic entries bundle anchor and $ together but don't explicitly label an 'anchor' line distinct from price as the spec's example table does \u2014 minor formatting drift from the 'Pricing logic \u2014 what the price is anchored against' requirement",
+      "Studio tier is priced per-sprint while BYO base and upgrades are per-month, creating a unit mismatch when summing BYO against Studio's flagship config (no sprint-to-monthly reconciliation shown)",
+      "Flagship-protection math for Signature (~$42K BYO vs $35K flagship) is stated but not itemized, so the reader can't verify the sum from the per-dimension upgrade list"
+    ],
+    "suggested_fixes": [
+      "Split each tier row into explicit 'Price' and 'Anchor' sub-fields to mirror the inline example's structure",
+      "Add a one-line note reconciling Studio's per-sprint price to a monthly-equivalent (or price BYO base per-sprint) so flagship-protection comparisons use consistent units",
+      "Show the itemized BYO buildup for Signature and Principal configs (e.g., $18K base + $8K + $6K + ... = $42K) to make flagship-protection auditable"
+    ]
+  },
+  {
+    "id": "skill-on-itself",
+    "passed": true,
+    "gaps": [
+      "Part 3 tier table convention: inline example shows tiers rendered as a compact table with Price and Anchor columns; this output uses prose blocks per tier (acceptable but diverges from example formatting)",
+      "Follow-up menu offers three options ('Want me to: a/b/c') rather than the spec's 'offer one based on context'",
+      "Memory preamble omitted with no indication whether memory was checked \u2014 spec says omit silently when unavailable, so acceptable, but a reviewer can't verify",
+      "Ceiling definition is described relatively ('sum of Studio + 2 templates + white-label') rather than as a concrete threshold, which is harder for a configurator to enforce deterministically"
+    ],
+    "suggested_fixes": [
+      "Consider rendering the three tiers as a Tier/Price/Anchor table matching the inline example's format for consistency",
+      "Pick one follow-up aligned to context (likely pricing re-anchor, since tokens were used) instead of offering three",
+      "No fix needed on memory \u2014 behavior matches spec \u2014 but could add a one-line '(no prior runs found)' note for transparency",
+      "Express the ceiling as a specific token sum (e.g., 'above $B + 2\u00d7$d + $m routes to Enterprise') so the configurator has a hard numeric gate"
+    ]
+  }
+]
